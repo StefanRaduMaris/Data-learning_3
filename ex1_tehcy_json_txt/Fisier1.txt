@@ -1,0 +1,2 @@
+1 b'You have to make sure to set the algorithm right for the losses fragmentation'
+2 b'You should really get to fixing the analog resistance'
